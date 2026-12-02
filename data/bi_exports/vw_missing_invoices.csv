@@ -1,0 +1,201 @@
+order_id,customer_id,customer_name,region,product_sku,product_category,order_date,fiscal_quarter,quantity,unit_price,order_total,currency,order_status,discrepancy_type
+ORD-2026-00045,CUST-1152,Beacon Supply Co.,APAC,SKU-105,Packaging,2026-01-03,2026-Q1,134,384.67,51545.78,USD,Shipped,Missing Invoice
+ORD-2026-00112,CUST-1010,Vanguard Partners LLC,EMEA,SKU-118,Home & Office,2026-04-28,2026-Q2,123,296.8,36506.4,USD,Fulfilled,Missing Invoice
+ORD-2026-00115,CUST-1055,Bridgeport Supply Co.,LATAM,SKU-107,Apparel,2026-04-25,2026-Q2,10,185.26,1852.6,USD,Fulfilled,Missing Invoice
+ORD-2026-00124,CUST-1227,Silverline Merchants,APAC,SKU-140,Packaging,2026-04-30,2026-Q2,185,170.05,31459.25,USD,Fulfilled,Missing Invoice
+ORD-2026-00209,CUST-1173,Clearwater Distributors,LATAM,SKU-117,Apparel,2026-10-16,2026-Q4,119,290.56,34576.64,USD,Fulfilled,Missing Invoice
+ORD-2026-00364,CUST-1200,Ironwood Enterprises,EMEA,SKU-112,Apparel,2026-02-16,2026-Q1,186,135.16,25139.76,USD,Fulfilled,Missing Invoice
+ORD-2026-00483,CUST-1174,Meridian Wholesale,North America,SKU-139,Industrial Supply,2026-09-08,2026-Q3,42,298.51,12537.42,USD,Fulfilled,Missing Invoice
+ORD-2026-00491,CUST-1059,Bridgeport Wholesale,LATAM,SKU-136,Electronics,2026-02-15,2026-Q1,211,377.85,79726.35,USD,Fulfilled,Missing Invoice
+ORD-2026-00502,CUST-1091,Silverline Supply Co.,LATAM,SKU-137,Apparel,2026-01-23,2026-Q1,163,18.6,3031.8,USD,Shipped,Missing Invoice
+ORD-2026-00529,CUST-1020,Ironwood Supply Co.,North America,SKU-130,Packaging,2026-07-14,2026-Q3,98,112.81,11055.38,USD,Fulfilled,Missing Invoice
+ORD-2026-00587,CUST-1107,Crestline Distributors,LATAM,SKU-118,Home & Office,2026-11-19,2026-Q4,181,285.7,51711.7,USD,Shipped,Missing Invoice
+ORD-2026-00593,CUST-1212,Bluewater Supply Co.,LATAM,SKU-123,Home & Office,2026-09-29,2026-Q3,165,142.97,23590.05,USD,Fulfilled,Missing Invoice
+ORD-2026-00613,CUST-1157,Summit Partners LLC,LATAM,SKU-134,Industrial Supply,2026-09-28,2026-Q3,168,120.44,20233.92,USD,Fulfilled,Missing Invoice
+ORD-2026-00618,CUST-1139,Keystone Trading Group,LATAM,SKU-125,Packaging,2026-02-07,2026-Q1,180,328.6,59148.0,USD,Fulfilled,Missing Invoice
+ORD-2026-00625,CUST-1088,Clearwater Trading Group,APAC,SKU-140,Packaging,2026-04-24,2026-Q2,46,169.43,7793.78,USD,Shipped,Missing Invoice
+ORD-2026-00632,CUST-1003,Northstar Enterprises,LATAM,SKU-102,Apparel,2026-05-31,2026-Q2,25,411.98,10299.5,USD,Shipped,Missing Invoice
+ORD-2026-00663,CUST-1097,Crestline Wholesale,North America,SKU-115,Packaging,2026-05-20,2026-Q2,209,429.97,89863.73,USD,Shipped,Missing Invoice
+ORD-2026-00708,CUST-1154,Crestline Goods Inc.,EMEA,SKU-139,Industrial Supply,2026-12-31,2026-Q4,92,290.31,26708.52,USD,Shipped,Missing Invoice
+ORD-2026-00754,CUST-1119,Silverline Supply Co.,North America,SKU-124,Industrial Supply,2026-09-03,2026-Q3,167,336.89,56260.63,USD,Fulfilled,Missing Invoice
+ORD-2026-00819,CUST-1001,Summit Partners LLC,EMEA,SKU-106,Electronics,2026-02-25,2026-Q1,57,316.45,18037.65,USD,Fulfilled,Missing Invoice
+ORD-2026-00853,CUST-1237,Oakridge Goods Inc.,APAC,SKU-133,Home & Office,2026-12-04,2026-Q4,148,155.76,23052.48,USD,Shipped,Missing Invoice
+ORD-2026-00869,CUST-1165,Bridgeport Merchants,North America,SKU-119,Industrial Supply,2026-06-10,2026-Q2,126,78.59,9902.34,USD,Shipped,Missing Invoice
+ORD-2026-00928,CUST-1173,Clearwater Distributors,LATAM,SKU-117,Apparel,2026-01-26,2026-Q1,95,283.66,26947.7,USD,Shipped,Missing Invoice
+ORD-2026-00942,CUST-1155,Oakridge Wholesale,APAC,SKU-133,Home & Office,2026-07-19,2026-Q3,169,155.62,26299.78,USD,Shipped,Missing Invoice
+ORD-2026-00954,CUST-1193,Redwood Enterprises,LATAM,SKU-131,Electronics,2026-10-14,2026-Q4,98,70.09,6868.82,USD,Shipped,Missing Invoice
+ORD-2026-00957,CUST-1163,Ironwood Merchants,EMEA,SKU-104,Industrial Supply,2026-06-10,2026-Q2,24,289.88,6957.12,USD,Fulfilled,Missing Invoice
+ORD-2026-01005,CUST-1013,Meridian Merchants,North America,SKU-120,Packaging,2026-09-10,2026-Q3,106,355.16,37646.96,USD,Fulfilled,Missing Invoice
+ORD-2026-01016,CUST-1020,Ironwood Supply Co.,North America,SKU-105,Packaging,2026-10-01,2026-Q4,125,392.71,49088.75,USD,Shipped,Missing Invoice
+ORD-2026-01118,CUST-1164,Northstar Supply Co.,APAC,SKU-105,Packaging,2026-04-24,2026-Q2,82,370.96,30418.72,USD,Fulfilled,Missing Invoice
+ORD-2026-01148,CUST-1077,Redwood Partners LLC,LATAM,SKU-119,Industrial Supply,2026-01-21,2026-Q1,136,79.1,10757.6,USD,Fulfilled,Missing Invoice
+ORD-2026-01331,CUST-1247,Westfield Enterprises,APAC,SKU-115,Packaging,2026-08-09,2026-Q3,196,410.83,80522.68,USD,Fulfilled,Missing Invoice
+ORD-2026-01356,CUST-1236,Meridian Supply Co.,LATAM,SKU-108,Home & Office,2026-09-14,2026-Q3,109,356.73,38883.57,USD,Shipped,Missing Invoice
+ORD-2026-01468,CUST-1016,Bridgeport Merchants,EMEA,SKU-102,Apparel,2026-01-08,2026-Q1,43,386.24,16608.32,USD,Fulfilled,Missing Invoice
+ORD-2026-01480,CUST-1047,Westfield Enterprises,EMEA,SKU-105,Packaging,2026-05-18,2026-Q2,136,376.92,51261.12,USD,Fulfilled,Missing Invoice
+ORD-2026-01485,CUST-1025,Keystone Wholesale,LATAM,SKU-136,Electronics,2026-10-03,2026-Q4,179,388.3,69505.7,USD,Fulfilled,Missing Invoice
+ORD-2026-01499,CUST-1226,Harbor Merchants,North America,SKU-104,Industrial Supply,2026-02-24,2026-Q1,156,304.38,47483.28,USD,Fulfilled,Missing Invoice
+ORD-2026-01532,CUST-1172,Oakridge Wholesale,APAC,SKU-103,Home & Office,2026-08-03,2026-Q3,163,234.67,38251.21,USD,Fulfilled,Missing Invoice
+ORD-2026-01668,CUST-1154,Crestline Goods Inc.,EMEA,SKU-131,Electronics,2026-10-30,2026-Q4,49,67.31,3298.19,USD,Fulfilled,Missing Invoice
+ORD-2026-01699,CUST-1081,Oakridge Supply Co.,North America,SKU-105,Packaging,2026-02-13,2026-Q1,64,407.28,26065.92,USD,Shipped,Missing Invoice
+ORD-2026-01722,CUST-1247,Westfield Enterprises,APAC,SKU-125,Packaging,2026-02-06,2026-Q1,135,334.27,45126.45,USD,Fulfilled,Missing Invoice
+ORD-2026-01723,CUST-1146,Westfield Supply Co.,North America,SKU-138,Home & Office,2026-08-12,2026-Q3,142,329.71,46818.82,USD,Shipped,Missing Invoice
+ORD-2026-01786,CUST-1197,Ironwood Trading Group,EMEA,SKU-118,Home & Office,2026-02-22,2026-Q1,25,288.05,7201.25,USD,Shipped,Missing Invoice
+ORD-2026-01821,CUST-1141,Crestline Merchants,APAC,SKU-104,Industrial Supply,2026-11-21,2026-Q4,131,307.3,40256.3,USD,Fulfilled,Missing Invoice
+ORD-2026-01841,CUST-1095,Keystone Partners LLC,LATAM,SKU-123,Home & Office,2026-03-23,2026-Q1,204,156.2,31864.8,USD,Fulfilled,Missing Invoice
+ORD-2026-01901,CUST-1185,Summit Distributors,LATAM,SKU-129,Industrial Supply,2026-07-24,2026-Q3,123,18.04,2218.92,USD,Fulfilled,Missing Invoice
+ORD-2026-01952,CUST-1222,Bridgeport Merchants,APAC,SKU-112,Apparel,2026-09-02,2026-Q3,45,138.79,6245.55,USD,Shipped,Missing Invoice
+ORD-2026-01953,CUST-1214,Keystone Merchants,APAC,SKU-126,Electronics,2026-03-05,2026-Q1,33,297.11,9804.63,USD,Shipped,Missing Invoice
+ORD-2026-02082,CUST-1055,Bridgeport Supply Co.,LATAM,SKU-132,Apparel,2026-10-31,2026-Q4,41,308.94,12666.54,USD,Shipped,Missing Invoice
+ORD-2026-02086,CUST-1017,Northstar Trading Group,North America,SKU-130,Packaging,2026-10-23,2026-Q4,25,113.67,2841.75,USD,Shipped,Missing Invoice
+ORD-2026-02144,CUST-1042,Clearwater Supply Co.,North America,SKU-110,Packaging,2026-05-07,2026-Q2,9,184.92,1664.28,USD,Fulfilled,Missing Invoice
+ORD-2026-02301,CUST-1094,Bridgeport Supply Co.,North America,SKU-102,Apparel,2026-01-30,2026-Q1,113,380.67,43015.71,USD,Shipped,Missing Invoice
+ORD-2026-02322,CUST-1210,Crestline Supply Co.,EMEA,SKU-110,Packaging,2026-06-12,2026-Q2,210,187.61,39398.1,USD,Fulfilled,Missing Invoice
+ORD-2026-02393,CUST-1129,Oakridge Enterprises,EMEA,SKU-125,Packaging,2026-11-10,2026-Q4,20,329.87,6597.4,USD,Fulfilled,Missing Invoice
+ORD-2026-02536,CUST-1200,Ironwood Enterprises,EMEA,SKU-120,Packaging,2026-11-26,2026-Q4,81,377.94,30613.14,USD,Shipped,Missing Invoice
+ORD-2026-02580,CUST-1125,Vanguard Trading Group,LATAM,SKU-107,Apparel,2026-08-24,2026-Q3,140,177.93,24910.2,USD,Fulfilled,Missing Invoice
+ORD-2026-02740,CUST-1002,Bluewater Supply Co.,EMEA,SKU-121,Electronics,2026-12-11,2026-Q4,181,355.67,64376.27,USD,Shipped,Missing Invoice
+ORD-2026-02827,CUST-1102,Meridian Wholesale,North America,SKU-122,Apparel,2026-11-21,2026-Q4,91,241.52,21978.32,USD,Shipped,Missing Invoice
+ORD-2026-02858,CUST-1130,Vanguard Merchants,North America,SKU-139,Industrial Supply,2026-07-19,2026-Q3,193,280.02,54043.86,USD,Shipped,Missing Invoice
+ORD-2026-02882,CUST-1022,Vanguard Trading Group,LATAM,SKU-114,Industrial Supply,2026-10-10,2026-Q4,30,344.92,10347.6,USD,Fulfilled,Missing Invoice
+ORD-2026-02949,CUST-1110,Westfield Enterprises,APAC,SKU-138,Home & Office,2026-11-02,2026-Q4,130,336.28,43716.4,USD,Shipped,Missing Invoice
+ORD-2026-02961,CUST-1010,Vanguard Partners LLC,EMEA,SKU-129,Industrial Supply,2026-10-30,2026-Q4,182,17.91,3259.62,USD,Shipped,Missing Invoice
+ORD-2026-03001,CUST-1234,Bridgeport Trading Group,APAC,SKU-119,Industrial Supply,2026-09-17,2026-Q3,189,74.84,14144.76,USD,Shipped,Missing Invoice
+ORD-2026-03053,CUST-1152,Beacon Supply Co.,APAC,SKU-124,Industrial Supply,2026-03-28,2026-Q1,50,343.62,17181.0,USD,Shipped,Missing Invoice
+ORD-2026-03149,CUST-1037,Bluewater Goods Inc.,APAC,SKU-123,Home & Office,2026-04-23,2026-Q2,47,145.14,6821.58,USD,Shipped,Missing Invoice
+ORD-2026-03185,CUST-1074,Vanguard Distributors,North America,SKU-119,Industrial Supply,2026-12-18,2026-Q4,53,71.97,3814.41,USD,Shipped,Missing Invoice
+ORD-2026-03207,CUST-1238,Crestline Partners LLC,APAC,SKU-134,Industrial Supply,2026-03-02,2026-Q1,30,116.52,3495.6,USD,Shipped,Missing Invoice
+ORD-2026-03215,CUST-1237,Oakridge Goods Inc.,APAC,SKU-103,Home & Office,2026-05-29,2026-Q2,111,240.87,26736.57,USD,Shipped,Missing Invoice
+ORD-2026-03419,CUST-1032,Keystone Goods Inc.,North America,SKU-137,Apparel,2026-07-23,2026-Q3,206,18.43,3796.58,USD,Shipped,Missing Invoice
+ORD-2026-03436,CUST-1072,Bluewater Partners LLC,APAC,SKU-122,Apparel,2026-10-31,2026-Q4,125,246.54,30817.5,USD,Shipped,Missing Invoice
+ORD-2026-03534,CUST-1224,Oakridge Distributors,North America,SKU-113,Home & Office,2026-10-24,2026-Q4,159,223.74,35574.66,USD,Shipped,Missing Invoice
+ORD-2026-03634,CUST-1030,Vanguard Enterprises,LATAM,SKU-127,Apparel,2026-12-10,2026-Q4,116,192.91,22377.56,USD,Fulfilled,Missing Invoice
+ORD-2026-03702,CUST-1246,Redwood Partners LLC,APAC,SKU-119,Industrial Supply,2026-11-05,2026-Q4,12,75.64,907.68,USD,Shipped,Missing Invoice
+ORD-2026-03729,CUST-1181,Ironwood Merchants,North America,SKU-122,Apparel,2026-07-16,2026-Q3,64,239.88,15352.32,USD,Shipped,Missing Invoice
+ORD-2026-03750,CUST-1208,Oakridge Supply Co.,LATAM,SKU-107,Apparel,2026-12-03,2026-Q4,206,183.94,37891.64,USD,Fulfilled,Missing Invoice
+ORD-2026-03771,CUST-1250,Ironwood Wholesale,North America,SKU-110,Packaging,2026-10-19,2026-Q4,180,181.28,32630.4,USD,Shipped,Missing Invoice
+ORD-2026-03993,CUST-1151,Summit Wholesale,EMEA,SKU-112,Apparel,2026-02-09,2026-Q1,37,135.6,5017.2,USD,Fulfilled,Missing Invoice
+ORD-2026-03998,CUST-1025,Keystone Wholesale,LATAM,SKU-120,Packaging,2026-05-20,2026-Q2,24,384.71,9233.04,USD,Shipped,Missing Invoice
+ORD-2026-04069,CUST-1038,Clearwater Goods Inc.,EMEA,SKU-137,Apparel,2026-11-25,2026-Q4,24,17.31,415.44,USD,Shipped,Missing Invoice
+ORD-2026-04083,CUST-1130,Vanguard Merchants,North America,SKU-135,Packaging,2026-11-12,2026-Q4,216,74.18,16022.88,USD,Fulfilled,Missing Invoice
+ORD-2026-04268,CUST-1244,Silverline Supply Co.,EMEA,SKU-115,Packaging,2026-06-19,2026-Q2,188,426.25,80135.0,USD,Fulfilled,Missing Invoice
+ORD-2026-04320,CUST-1110,Westfield Enterprises,APAC,SKU-105,Packaging,2026-10-29,2026-Q4,56,392.13,21959.28,USD,Fulfilled,Missing Invoice
+ORD-2026-04355,CUST-1074,Vanguard Distributors,North America,SKU-108,Home & Office,2026-04-17,2026-Q2,218,358.31,78111.58,USD,Shipped,Missing Invoice
+ORD-2026-04465,CUST-1024,Crestline Supply Co.,North America,SKU-134,Industrial Supply,2026-10-24,2026-Q4,52,120.74,6278.48,USD,Fulfilled,Missing Invoice
+ORD-2026-04514,CUST-1146,Westfield Supply Co.,North America,SKU-109,Industrial Supply,2026-12-11,2026-Q4,78,89.01,6942.78,USD,Shipped,Missing Invoice
+ORD-2026-04551,CUST-1098,Westfield Trading Group,EMEA,SKU-104,Industrial Supply,2026-04-12,2026-Q2,127,310.86,39479.22,USD,Fulfilled,Missing Invoice
+ORD-2026-04706,CUST-1064,Redwood Goods Inc.,North America,SKU-136,Electronics,2026-07-04,2026-Q3,66,410.28,27078.48,USD,Shipped,Missing Invoice
+ORD-2026-04775,CUST-1047,Westfield Enterprises,EMEA,SKU-119,Industrial Supply,2026-07-09,2026-Q3,89,75.86,6751.54,USD,Shipped,Missing Invoice
+ORD-2026-04891,CUST-1142,Harbor Supply Co.,EMEA,SKU-129,Industrial Supply,2026-07-09,2026-Q3,18,16.82,302.76,USD,Shipped,Missing Invoice
+ORD-2026-04953,CUST-1115,Silverline Enterprises,LATAM,SKU-118,Home & Office,2026-12-10,2026-Q4,107,297.32,31813.24,USD,Fulfilled,Missing Invoice
+ORD-2026-04966,CUST-1002,Bluewater Supply Co.,EMEA,SKU-119,Industrial Supply,2026-07-12,2026-Q3,110,78.1,8591.0,USD,Shipped,Missing Invoice
+ORD-2026-05003,CUST-1183,Beacon Enterprises,APAC,SKU-123,Home & Office,2026-02-08,2026-Q1,25,144.78,3619.5,USD,Fulfilled,Missing Invoice
+ORD-2026-05095,CUST-1199,Clearwater Distributors,LATAM,SKU-101,Electronics,2026-01-08,2026-Q1,7,170.56,1193.92,USD,Shipped,Missing Invoice
+ORD-2026-05108,CUST-1130,Vanguard Merchants,North America,SKU-131,Electronics,2026-12-13,2026-Q4,75,71.99,5399.25,USD,Fulfilled,Missing Invoice
+ORD-2026-05179,CUST-1072,Bluewater Partners LLC,APAC,SKU-107,Apparel,2026-07-31,2026-Q3,29,188.69,5472.01,USD,Fulfilled,Missing Invoice
+ORD-2026-05241,CUST-1039,Summit Supply Co.,EMEA,SKU-102,Apparel,2026-07-15,2026-Q3,189,400.16,75630.24,USD,Fulfilled,Missing Invoice
+ORD-2026-05383,CUST-1109,Westfield Wholesale,LATAM,SKU-123,Home & Office,2026-07-28,2026-Q3,23,145.62,3349.26,USD,Shipped,Missing Invoice
+ORD-2026-05410,CUST-1019,Summit Trading Group,North America,SKU-108,Home & Office,2026-04-26,2026-Q2,153,344.76,52748.28,USD,Shipped,Missing Invoice
+ORD-2026-05478,CUST-1031,Bridgeport Goods Inc.,LATAM,SKU-121,Electronics,2026-09-25,2026-Q3,100,343.77,34377.0,USD,Fulfilled,Missing Invoice
+ORD-2026-05484,CUST-1072,Bluewater Partners LLC,APAC,SKU-131,Electronics,2026-04-07,2026-Q2,113,66.95,7565.35,USD,Shipped,Missing Invoice
+ORD-2026-05558,CUST-1136,Oakridge Wholesale,APAC,SKU-135,Packaging,2026-11-27,2026-Q4,217,69.25,15027.25,USD,Shipped,Missing Invoice
+ORD-2026-05592,CUST-1002,Bluewater Supply Co.,EMEA,SKU-120,Packaging,2026-12-11,2026-Q4,149,384.27,57256.23,USD,Fulfilled,Missing Invoice
+ORD-2026-05595,CUST-1187,Northstar Partners LLC,EMEA,SKU-131,Electronics,2026-09-06,2026-Q3,92,70.22,6460.24,USD,Shipped,Missing Invoice
+ORD-2026-05653,CUST-1014,Vanguard Supply Co.,APAC,SKU-118,Home & Office,2026-10-14,2026-Q4,188,286.13,53792.44,USD,Shipped,Missing Invoice
+ORD-2026-05660,CUST-1160,Keystone Trading Group,LATAM,SKU-116,Electronics,2026-08-12,2026-Q3,124,312.65,38768.6,USD,Shipped,Missing Invoice
+ORD-2026-05667,CUST-1107,Crestline Distributors,LATAM,SKU-106,Electronics,2026-01-14,2026-Q1,105,310.32,32583.6,USD,Shipped,Missing Invoice
+ORD-2026-05792,CUST-1213,Silverline Merchants,North America,SKU-135,Packaging,2026-02-07,2026-Q1,87,69.91,6082.17,USD,Fulfilled,Missing Invoice
+ORD-2026-05941,CUST-1026,Beacon Enterprises,LATAM,SKU-105,Packaging,2026-09-12,2026-Q3,24,378.71,9089.04,USD,Shipped,Missing Invoice
+ORD-2026-06038,CUST-1076,Ironwood Merchants,APAC,SKU-139,Industrial Supply,2026-01-11,2026-Q1,43,287.57,12365.51,USD,Fulfilled,Missing Invoice
+ORD-2026-06349,CUST-1249,Ironwood Goods Inc.,North America,SKU-114,Industrial Supply,2026-09-07,2026-Q3,50,359.76,17988.0,USD,Fulfilled,Missing Invoice
+ORD-2026-06582,CUST-1120,Silverline Enterprises,EMEA,SKU-115,Packaging,2026-02-23,2026-Q1,209,421.25,88041.25,USD,Fulfilled,Missing Invoice
+ORD-2026-06604,CUST-1242,Westfield Trading Group,APAC,SKU-120,Packaging,2026-08-25,2026-Q3,216,353.27,76306.32,USD,Shipped,Missing Invoice
+ORD-2026-06648,CUST-1172,Oakridge Wholesale,APAC,SKU-114,Industrial Supply,2026-04-25,2026-Q2,109,336.82,36713.38,USD,Fulfilled,Missing Invoice
+ORD-2026-06678,CUST-1015,Redwood Supply Co.,LATAM,SKU-134,Industrial Supply,2026-07-17,2026-Q3,75,120.99,9074.25,USD,Fulfilled,Missing Invoice
+ORD-2026-06755,CUST-1129,Oakridge Enterprises,EMEA,SKU-127,Apparel,2026-11-18,2026-Q4,138,190.73,26320.74,USD,Shipped,Missing Invoice
+ORD-2026-06957,CUST-1246,Redwood Partners LLC,APAC,SKU-118,Home & Office,2026-07-26,2026-Q3,73,307.09,22417.57,USD,Fulfilled,Missing Invoice
+ORD-2026-06969,CUST-1105,Bridgeport Merchants,LATAM,SKU-111,Electronics,2026-01-03,2026-Q1,169,293.93,49674.17,USD,Fulfilled,Missing Invoice
+ORD-2026-06975,CUST-1180,Vanguard Goods Inc.,APAC,SKU-111,Electronics,2026-07-28,2026-Q3,7,289.73,2028.11,USD,Shipped,Missing Invoice
+ORD-2026-07021,CUST-1229,Beacon Wholesale,LATAM,SKU-112,Apparel,2026-05-06,2026-Q2,193,135.42,26136.06,USD,Shipped,Missing Invoice
+ORD-2026-07449,CUST-1164,Northstar Supply Co.,APAC,SKU-109,Industrial Supply,2026-08-28,2026-Q3,110,85.9,9449.0,USD,Shipped,Missing Invoice
+ORD-2026-07516,CUST-1044,Clearwater Supply Co.,APAC,SKU-121,Electronics,2026-12-27,2026-Q4,48,357.01,17136.48,USD,Fulfilled,Missing Invoice
+ORD-2026-07581,CUST-1186,Summit Enterprises,APAC,SKU-135,Packaging,2026-02-17,2026-Q1,46,75.88,3490.48,USD,Fulfilled,Missing Invoice
+ORD-2026-07785,CUST-1009,Northstar Trading Group,EMEA,SKU-134,Industrial Supply,2026-12-13,2026-Q4,169,113.22,19134.18,USD,Fulfilled,Missing Invoice
+ORD-2026-07858,CUST-1221,Clearwater Enterprises,LATAM,SKU-127,Apparel,2026-07-07,2026-Q3,164,186.09,30518.76,USD,Shipped,Missing Invoice
+ORD-2026-07878,CUST-1108,Silverline Distributors,LATAM,SKU-123,Home & Office,2026-12-15,2026-Q4,87,145.18,12630.66,USD,Shipped,Missing Invoice
+ORD-2026-07889,CUST-1055,Bridgeport Supply Co.,LATAM,SKU-110,Packaging,2026-12-18,2026-Q4,117,192.94,22573.98,USD,Shipped,Missing Invoice
+ORD-2026-07910,CUST-1157,Summit Partners LLC,LATAM,SKU-131,Electronics,2026-01-19,2026-Q1,209,72.31,15112.79,USD,Fulfilled,Missing Invoice
+ORD-2026-07939,CUST-1197,Ironwood Trading Group,EMEA,SKU-125,Packaging,2026-04-22,2026-Q2,171,340.97,58305.87,USD,Fulfilled,Missing Invoice
+ORD-2026-07966,CUST-1120,Silverline Enterprises,EMEA,SKU-135,Packaging,2026-09-10,2026-Q3,49,73.94,3623.06,USD,Shipped,Missing Invoice
+ORD-2026-08053,CUST-1101,Crestline Enterprises,North America,SKU-122,Apparel,2026-12-23,2026-Q4,73,248.06,18108.38,USD,Shipped,Missing Invoice
+ORD-2026-08060,CUST-1126,Clearwater Distributors,North America,SKU-118,Home & Office,2026-08-01,2026-Q3,220,293.95,64669.0,USD,Shipped,Missing Invoice
+ORD-2026-08163,CUST-1193,Redwood Enterprises,LATAM,SKU-121,Electronics,2026-01-17,2026-Q1,59,329.22,19423.98,USD,Fulfilled,Missing Invoice
+ORD-2026-08205,CUST-1042,Clearwater Supply Co.,North America,SKU-113,Home & Office,2026-04-14,2026-Q2,14,222.08,3109.12,USD,Fulfilled,Missing Invoice
+ORD-2026-08207,CUST-1112,Harbor Wholesale,APAC,SKU-137,Apparel,2026-04-20,2026-Q2,204,16.97,3461.88,USD,Fulfilled,Missing Invoice
+ORD-2026-08228,CUST-1245,Crestline Enterprises,LATAM,SKU-131,Electronics,2026-11-29,2026-Q4,79,71.05,5612.95,USD,Fulfilled,Missing Invoice
+ORD-2026-08306,CUST-1067,Bridgeport Merchants,EMEA,SKU-139,Industrial Supply,2026-12-02,2026-Q4,121,275.82,33374.22,USD,Fulfilled,Missing Invoice
+ORD-2026-08334,CUST-1073,Ironwood Goods Inc.,North America,SKU-109,Industrial Supply,2026-05-04,2026-Q2,217,86.03,18668.51,USD,Shipped,Missing Invoice
+ORD-2026-08390,CUST-1175,Crestline Wholesale,North America,SKU-135,Packaging,2026-01-08,2026-Q1,181,75.2,13611.2,USD,Fulfilled,Missing Invoice
+ORD-2026-08494,CUST-1204,Silverline Wholesale,North America,SKU-101,Electronics,2026-02-14,2026-Q1,191,178.71,34133.61,USD,Fulfilled,Missing Invoice
+ORD-2026-08509,CUST-1070,Beacon Trading Group,EMEA,SKU-114,Industrial Supply,2026-07-16,2026-Q3,170,350.27,59545.9,USD,Fulfilled,Missing Invoice
+ORD-2026-08546,CUST-1131,Summit Trading Group,North America,SKU-101,Electronics,2026-05-13,2026-Q2,70,179.37,12555.9,USD,Fulfilled,Missing Invoice
+ORD-2026-08648,CUST-1175,Crestline Wholesale,North America,SKU-102,Apparel,2026-08-09,2026-Q3,99,407.13,40305.87,USD,Fulfilled,Missing Invoice
+ORD-2026-08685,CUST-1069,Meridian Partners LLC,North America,SKU-123,Home & Office,2026-10-11,2026-Q4,194,147.36,28587.84,USD,Fulfilled,Missing Invoice
+ORD-2026-08785,CUST-1106,Northstar Enterprises,LATAM,SKU-103,Home & Office,2026-03-12,2026-Q1,127,228.23,28985.21,USD,Shipped,Missing Invoice
+ORD-2026-08847,CUST-1002,Bluewater Supply Co.,EMEA,SKU-125,Packaging,2026-08-31,2026-Q3,87,360.61,31373.07,USD,Shipped,Missing Invoice
+ORD-2026-08856,CUST-1032,Keystone Goods Inc.,North America,SKU-119,Industrial Supply,2026-10-25,2026-Q4,93,77.77,7232.61,USD,Shipped,Missing Invoice
+ORD-2026-08897,CUST-1174,Meridian Wholesale,North America,SKU-134,Industrial Supply,2026-08-02,2026-Q3,85,122.92,10448.2,USD,Shipped,Missing Invoice
+ORD-2026-09028,CUST-1161,Bluewater Enterprises,North America,SKU-112,Apparel,2026-02-01,2026-Q1,83,133.94,11117.02,USD,Shipped,Missing Invoice
+ORD-2026-09105,CUST-1190,Summit Wholesale,LATAM,SKU-110,Packaging,2026-12-20,2026-Q4,186,198.31,36885.66,USD,Shipped,Missing Invoice
+ORD-2026-09152,CUST-1219,Northstar Wholesale,North America,SKU-105,Packaging,2026-10-31,2026-Q4,96,393.51,37776.96,USD,Shipped,Missing Invoice
+ORD-2026-09194,CUST-1197,Ironwood Trading Group,EMEA,SKU-113,Home & Office,2026-12-31,2026-Q4,115,230.1,26461.5,USD,Shipped,Missing Invoice
+ORD-2026-09292,CUST-1032,Keystone Goods Inc.,North America,SKU-107,Apparel,2026-08-13,2026-Q3,186,179.36,33360.96,USD,Fulfilled,Missing Invoice
+ORD-2026-09452,CUST-1105,Bridgeport Merchants,LATAM,SKU-133,Home & Office,2026-12-16,2026-Q4,46,148.14,6814.44,USD,Shipped,Missing Invoice
+ORD-2026-09472,CUST-1138,Silverline Supply Co.,APAC,SKU-105,Packaging,2026-06-18,2026-Q2,146,380.92,55614.32,USD,Shipped,Missing Invoice
+ORD-2026-09484,CUST-1005,Vanguard Enterprises,LATAM,SKU-128,Home & Office,2026-07-11,2026-Q3,38,104.31,3963.78,USD,Shipped,Missing Invoice
+ORD-2026-09541,CUST-1163,Ironwood Merchants,EMEA,SKU-101,Electronics,2026-08-02,2026-Q3,168,167.83,28195.44,USD,Shipped,Missing Invoice
+ORD-2026-09569,CUST-1235,Westfield Supply Co.,LATAM,SKU-117,Apparel,2026-08-21,2026-Q3,82,300.74,24660.68,USD,Shipped,Missing Invoice
+ORD-2026-09671,CUST-1040,Northstar Merchants,APAC,SKU-129,Industrial Supply,2026-12-05,2026-Q4,180,18.0,3240.0,USD,Fulfilled,Missing Invoice
+ORD-2026-09676,CUST-1010,Vanguard Partners LLC,EMEA,SKU-121,Electronics,2026-02-09,2026-Q1,56,327.05,18314.8,USD,Fulfilled,Missing Invoice
+ORD-2026-09757,CUST-1125,Vanguard Trading Group,LATAM,SKU-120,Packaging,2026-05-05,2026-Q2,86,367.46,31601.56,USD,Fulfilled,Missing Invoice
+ORD-2026-09766,CUST-1125,Vanguard Trading Group,LATAM,SKU-130,Packaging,2026-07-18,2026-Q3,129,111.99,14446.71,USD,Shipped,Missing Invoice
+ORD-2026-10026,CUST-1244,Silverline Supply Co.,EMEA,SKU-111,Electronics,2026-04-24,2026-Q2,76,293.67,22318.92,USD,Fulfilled,Missing Invoice
+ORD-2026-10098,CUST-1214,Keystone Merchants,APAC,SKU-135,Packaging,2026-09-06,2026-Q3,39,72.63,2832.57,USD,Shipped,Missing Invoice
+ORD-2026-10158,CUST-1002,Bluewater Supply Co.,EMEA,SKU-128,Home & Office,2026-05-17,2026-Q2,77,100.49,7737.73,USD,Shipped,Missing Invoice
+ORD-2026-10281,CUST-1180,Vanguard Goods Inc.,APAC,SKU-112,Apparel,2026-04-21,2026-Q2,148,136.33,20176.84,USD,Fulfilled,Missing Invoice
+ORD-2026-10382,CUST-1060,Redwood Partners LLC,EMEA,SKU-106,Electronics,2026-03-13,2026-Q1,20,305.52,6110.4,USD,Shipped,Missing Invoice
+ORD-2026-10480,CUST-1130,Vanguard Merchants,North America,SKU-130,Packaging,2026-09-26,2026-Q3,76,115.32,8764.32,USD,Shipped,Missing Invoice
+ORD-2026-10512,CUST-1052,Bridgeport Trading Group,APAC,SKU-113,Home & Office,2026-04-15,2026-Q2,177,215.34,38115.18,USD,Shipped,Missing Invoice
+ORD-2026-10527,CUST-1107,Crestline Distributors,LATAM,SKU-139,Industrial Supply,2026-04-04,2026-Q2,9,299.73,2697.57,USD,Fulfilled,Missing Invoice
+ORD-2026-10542,CUST-1150,Bluewater Partners LLC,North America,SKU-117,Apparel,2026-02-17,2026-Q1,122,289.55,35325.1,USD,Shipped,Missing Invoice
+ORD-2026-10573,CUST-1161,Bluewater Enterprises,North America,SKU-101,Electronics,2026-04-21,2026-Q2,7,173.7,1215.9,USD,Fulfilled,Missing Invoice
+ORD-2026-10587,CUST-1052,Bridgeport Trading Group,APAC,SKU-127,Apparel,2026-08-20,2026-Q3,72,197.0,14184.0,USD,Fulfilled,Missing Invoice
+ORD-2026-10679,CUST-1111,Keystone Distributors,APAC,SKU-120,Packaging,2026-03-01,2026-Q1,217,357.42,77560.14,USD,Fulfilled,Missing Invoice
+ORD-2026-10779,CUST-1006,Redwood Enterprises,North America,SKU-123,Home & Office,2026-04-14,2026-Q2,6,154.42,926.52,USD,Fulfilled,Missing Invoice
+ORD-2026-10827,CUST-1209,Bridgeport Goods Inc.,LATAM,SKU-116,Electronics,2026-03-13,2026-Q1,122,336.94,41106.68,USD,Fulfilled,Missing Invoice
+ORD-2026-11093,CUST-1224,Oakridge Distributors,North America,SKU-128,Home & Office,2026-12-18,2026-Q4,37,99.3,3674.1,USD,Shipped,Missing Invoice
+ORD-2026-11095,CUST-1218,Summit Supply Co.,LATAM,SKU-119,Industrial Supply,2026-05-02,2026-Q2,215,72.43,15572.45,USD,Shipped,Missing Invoice
+ORD-2026-11097,CUST-1005,Vanguard Enterprises,LATAM,SKU-110,Packaging,2026-07-13,2026-Q3,51,183.24,9345.24,USD,Shipped,Missing Invoice
+ORD-2026-11098,CUST-1068,Keystone Distributors,EMEA,SKU-101,Electronics,2026-01-01,2026-Q1,60,178.51,10710.6,USD,Fulfilled,Missing Invoice
+ORD-2026-11101,CUST-1018,Crestline Enterprises,EMEA,SKU-118,Home & Office,2026-07-09,2026-Q3,195,301.6,58812.0,USD,Fulfilled,Missing Invoice
+ORD-2026-11111,CUST-1241,Clearwater Goods Inc.,APAC,SKU-127,Apparel,2026-04-04,2026-Q2,115,195.05,22430.75,USD,Fulfilled,Missing Invoice
+ORD-2026-11115,CUST-1100,Westfield Enterprises,APAC,SKU-102,Apparel,2026-02-07,2026-Q1,131,382.36,50089.16,USD,Fulfilled,Missing Invoice
+ORD-2026-11189,CUST-1187,Northstar Partners LLC,EMEA,SKU-119,Industrial Supply,2026-10-17,2026-Q4,214,76.62,16396.68,USD,Fulfilled,Missing Invoice
+ORD-2026-11217,CUST-1042,Clearwater Supply Co.,North America,SKU-129,Industrial Supply,2026-02-02,2026-Q1,6,16.89,101.34,USD,Shipped,Missing Invoice
+ORD-2026-11221,CUST-1217,Crestline Distributors,LATAM,SKU-109,Industrial Supply,2026-07-15,2026-Q3,192,88.47,16986.24,USD,Fulfilled,Missing Invoice
+ORD-2026-11235,CUST-1126,Clearwater Distributors,North America,SKU-136,Electronics,2026-03-23,2026-Q1,26,386.18,10040.68,USD,Fulfilled,Missing Invoice
+ORD-2026-11276,CUST-1144,Keystone Partners LLC,North America,SKU-111,Electronics,2026-11-11,2026-Q4,67,278.0,18626.0,USD,Fulfilled,Missing Invoice
+ORD-2026-11444,CUST-1195,Keystone Enterprises,LATAM,SKU-125,Packaging,2026-11-14,2026-Q4,30,345.76,10372.8,USD,Shipped,Missing Invoice
+ORD-2026-11497,CUST-1162,Westfield Partners LLC,North America,SKU-102,Apparel,2026-08-13,2026-Q3,113,406.92,45981.96,USD,Shipped,Missing Invoice
+ORD-2026-11571,CUST-1152,Beacon Supply Co.,APAC,SKU-105,Packaging,2026-02-18,2026-Q1,87,404.17,35162.79,USD,Shipped,Missing Invoice
+ORD-2026-11572,CUST-1240,Bridgeport Merchants,North America,SKU-125,Packaging,2026-03-25,2026-Q1,57,354.81,20224.17,USD,Shipped,Missing Invoice
+ORD-2026-11606,CUST-1105,Bridgeport Merchants,LATAM,SKU-114,Industrial Supply,2026-06-11,2026-Q2,115,344.45,39611.75,USD,Fulfilled,Missing Invoice
+ORD-2026-11650,CUST-1173,Clearwater Distributors,LATAM,SKU-110,Packaging,2026-02-21,2026-Q1,101,182.58,18440.58,USD,Fulfilled,Missing Invoice
+ORD-2026-11674,CUST-1230,Beacon Merchants,APAC,SKU-117,Apparel,2026-07-21,2026-Q3,52,291.81,15174.12,USD,Fulfilled,Missing Invoice
+ORD-2026-11704,CUST-1237,Oakridge Goods Inc.,APAC,SKU-123,Home & Office,2026-06-07,2026-Q2,81,156.43,12670.83,USD,Fulfilled,Missing Invoice
+ORD-2026-11706,CUST-1234,Bridgeport Trading Group,APAC,SKU-138,Home & Office,2026-10-05,2026-Q4,158,317.3,50133.4,USD,Shipped,Missing Invoice
+ORD-2026-11721,CUST-1128,Westfield Merchants,North America,SKU-115,Packaging,2026-02-16,2026-Q1,8,419.76,3358.08,USD,Fulfilled,Missing Invoice
+ORD-2026-11773,CUST-1203,Ironwood Supply Co.,LATAM,SKU-101,Electronics,2026-11-15,2026-Q4,90,173.48,15613.2,USD,Fulfilled,Missing Invoice
+ORD-2026-11850,CUST-1189,Redwood Enterprises,APAC,SKU-131,Electronics,2026-07-12,2026-Q3,128,68.85,8812.8,USD,Fulfilled,Missing Invoice
+ORD-2026-11893,CUST-1032,Keystone Goods Inc.,North America,SKU-110,Packaging,2026-10-07,2026-Q4,136,184.13,25041.68,USD,Shipped,Missing Invoice
+ORD-2026-11958,CUST-1233,Westfield Distributors,North America,SKU-132,Apparel,2026-07-29,2026-Q3,136,313.57,42645.52,USD,Shipped,Missing Invoice

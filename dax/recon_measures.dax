@@ -1,0 +1,27 @@
+// Core Sales & Invoice Reconciliation DAX Measures
+// Target tables: system_orders, actual_invoices, vw_missing_invoices,
+//                vw_price_variances, vw_duplicate_invoices
+
+Total Ordered Value =
+SUM('system_orders'[order_total])
+
+Total Invoiced Value =
+SUM('actual_invoices'[invoiced_total])
+
+Net Variance Amount =
+[Total Invoiced Value] - [Total Ordered Value]
+
+Unbilled Order Count =
+COUNTROWS('vw_missing_invoices')
+
+Duplicate Invoice Exposure =
+SUM('vw_duplicate_invoices'[excess_exposure_amount])
+
+Reconciliation Accuracy % =
+VAR TotalOrders = COUNTROWS('system_orders')
+VAR UnbilledOrders = COUNTROWS('vw_missing_invoices')
+VAR PriceVarianceOrders = DISTINCTCOUNT('vw_price_variances'[order_id])
+VAR DuplicateOrders = DISTINCTCOUNT('vw_duplicate_invoices'[order_id])
+VAR CleanOrders = TotalOrders - UnbilledOrders - PriceVarianceOrders - DuplicateOrders
+RETURN
+    DIVIDE(CleanOrders, TotalOrders, 0)
